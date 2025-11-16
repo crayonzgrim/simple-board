@@ -1,0 +1,50 @@
+# 모노레포 공통 설정
+.DS_Store
+*.log
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Backend (Spring Boot + Kotlin + Gradle)
+backend/.gradle/
+backend/build/
+backend/out/
+backend/bin/
+backend/.gradle
+backend/.settings/
+backend/.classpath
+backend/.project
+
+# Client (Next.js)
+client/node_modules/
+client/.next/
+client/out/
+client/build/
+client/.pnpm-debug.log*
+client/.yarn/*
+!client/.yarn/patches
+!client/.yarn/plugins
+!client/.yarn/releases
+!client/.yarn/versions
+
+# 환경 변수 (보안)
+client/.env*.local
+client/.env.development
+client/.env.production
+
+# TypeScript
+client/*.tsbuildinfo
+client/next-env.d.ts
+
+# 테스트 커버리지
+backend/coverage/
+client/coverage/
+
+# 임시 파일
+*.tmp
+*.temp
